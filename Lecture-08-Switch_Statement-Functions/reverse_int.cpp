@@ -2,23 +2,23 @@
 using namespace std;
 
 int main(){
-    int n , rem=0,rev=0;
+    int n , remainder=0,reverse=0;
     cout<<"Enter the number to be reversed:";
     cin>>n;
     int temp = n;
 
     while(n!=0){
-        rem = n%10;
+        remainder = n%10;
 
-        if(rev>INT_MAX || (rev >INT_MAX && rem>7)){
+        if(reverse>INT_MAX || (reverse >INT_MAX && remainder>7)){
             return 0;
         }
-        if(rev< INT_MIN || (rev<INT_MIN && rem<-8)){
+        if(reverse< INT_MIN || (reverse<INT_MIN && remainder<-8)){
             return 0;
         }
-        rev = rev*10 + rem;
+        reverse = reverse*10 + remainder;
         n /=10;
     }
-    cout<< "The reverse of "<< temp <<" is:"<<rev;
+    cout<< "The reverse of "<< temp <<" is:"<<reverse;
     return 0;
 }
