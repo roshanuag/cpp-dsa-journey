@@ -41,19 +41,19 @@ int main() {
 
     switch (choice) {
         case 1:
-            cout << "Your weight on Mercury would be: " << onMercury(weight) << endl;
+            cout << "Your weight on Mercury : " << onMercury(weight) << endl;
             break;
         case 2:
-            cout << "Your weight on Venus would be: " << onVenus(weight) << endl;
+            cout << "Your weight on Venus : " << onVenus(weight) << endl;
             break;
         case 3:
-            cout << "Your weight on Mars would be: " << onMars(weight) << endl;
+            cout << "Your weight on Mars : " << onMars(weight) << endl;
             break;
         case 4:
-            cout << "Your weight on Jupiter would be: " << onJupiter(weight) << endl;
+            cout << "Your weight on Jupiter : " << onJupiter(weight) << endl;
             break;
         case 5:
-            cout << "Your weight on Saturn would be: " << onSaturn(weight) << endl;
+            cout << "Your weight on Saturn : " << onSaturn(weight) << endl;
             break;
         default:
             cout << "Invalid choice! Please select a number between 1 and 5." << endl;
