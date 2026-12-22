@@ -1,12 +1,12 @@
 #include <iostream>
 using namespace std;
 
-double calculatePrice(int tickets, double pricePerSeat) {
-    return tickets * pricePerSeat;
+double calculatePrice(int tk, double pricePerSeat) {
+    return tk * pricePerSeat;
 }
 
 int main() {
-    int seatType, tickets;
+    int seatType, tk;
     double total = 0;
 
     cout << "Select Seat Type:\n";
@@ -16,25 +16,26 @@ int main() {
     cout << "Choice (1-3): ";
     cin >> seatType;
 
-    cout << "How many tickets? ";
-    cin >> tickets;
+    cout << "How many tk? ";
+    cin >> tk;
 
     switch (seatType) {
         case 1:
-            total = calculatePrice(tickets, 8.50);
+            total = calculatePrice(tk
+        , 8.50);
             break;
         case 2:
-            total = calculatePrice(tickets, 13.00);
+            total = calculatePrice(tk, 13.00);
             break;
         case 3:
-            total = calculatePrice(tickets, 16.50);
+            total = calculatePrice(tk, 16.50);
             break;
         default:
             cout << "Invalid seat type!\n";
             return 1;
     }
 
-    cout << "Total cost for " << tickets << " ticket(s): $" << total << "\n";
+    cout << "Total cost for " << tk << " ticket(s): $" << total << "\n";
 
     return 0;
 }
